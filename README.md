@@ -2,10 +2,9 @@
 
 ### Integrantes
 
-- **Integrante 1**: (preencher nome)
-- **Integrante 2**: (preencher nome)
-- **Integrante 3**: (preencher nome)
-- **Integrante 4**: (preencher nome)
+- **Integrante 1**: Rafael Souto Sena - 2310095
+- **Integrante 2**: Felipe Rodrigues Sousa - 2310179
+- **Integrante 3**: Yuri Peixoto de Souza - 2310103
 
 ### Tecnologias utilizadas
 
