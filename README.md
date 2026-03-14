@@ -5,6 +5,7 @@
 - **Integrante 1**: Rafael Souto Sena - 2310095
 - **Integrante 2**: Felipe Rodrigues Sousa - 2310179
 - **Integrante 3**: Yuri Peixoto de Souza - 2310103
+- **Integrante 4**: Davi Maestri Ribeiro - 2311143
 
 ### Tecnologias utilizadas
 
